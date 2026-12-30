@@ -1,0 +1,38 @@
+name: Daily news digest
+
+on:
+  schedule:
+    - cron: "40 1 * * *"   # 7:40 AM Dhaka time, every day
+  workflow_dispatch:         # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Write today's notes
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python3 digest.py
+
+      - name: Open a pull request for approval
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- posts.json; then echo "Nothing new today."; exit 0; fi
+          BRANCH="news-$(TZ=Asia/Dhaka date +%Y-%m-%d)"
+          git config user.name "news-digest"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add posts.json
+          git commit -m "News digest $(TZ=Asia/Dhaka date +%Y-%m-%d)"
+          git push --force origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" \
+            --title "News digest – $(TZ=Asia/Dhaka date '+%d %b %Y')" \
+            --body-file pr_body.md
