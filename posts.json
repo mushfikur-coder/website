@@ -1,0 +1,42 @@
+[
+{
+  "date": "2026-12-30",
+  "tag": "ML & AI",
+  "en": {
+    "title": "Data leakage: why some 99% accuracies aren't real",
+    "body": [
+      "Data leakage happens when information about the test set sneaks into training. The model then looks excellent on paper and fails on new patients.",
+      "Three common forms: oversampling (such as SMOTE) before the data is split, so synthetic copies of test samples end up in training; recordings from the same patient on both sides of the split; and features that define the label, such as predicting a questionnaire's depression score from the questionnaire's own items.",
+      "In my EMG work, fixing the first two moved 3-class accuracy from a published 95% to about 80%. The lower number is the one that holds up.",
+      "Quick checks: split by patient first, do every resampling and tuning step inside the training fold, and ask whether any feature could be computed from the label."
+    ]
+  },
+  "bn": {
+    "title": "ডেটা লিকেজ: কেন কিছু ৯৯% নির্ভুলতা আসল নয়",
+    "body": [
+      "ডেটা লিকেজ ঘটে যখন টেস্ট সেটের তথ্য কোনোভাবে ট্রেনিংয়ে ঢুকে পড়ে। তখন কাগজে-কলমে মডেলটিকে দারুণ দেখায়, কিন্তু নতুন রোগীর ক্ষেত্রে তা ব্যর্থ হয়।",
+      "তিনটি সাধারণ রূপ: ডেটা ভাগ করার আগেই ওভারস্যাম্পলিং (যেমন SMOTE) করা, ফলে টেস্ট নমুনার কৃত্রিম কপি ট্রেনিংয়ে চলে যায়; একই রোগীর রেকর্ডিং ট্রেন ও টেস্ট দুই ভাগেই রাখা; আর এমন ফিচার ব্যবহার করা যা দিয়েই লেবেল তৈরি, যেমন প্রশ্নপত্রের নিজের প্রশ্নগুলো দিয়েই সেই প্রশ্নপত্রের বিষণ্নতা স্কোর অনুমান করা।",
+      "আমার ইএমজি গবেষণায় প্রথম দুটি ভুল ঠিক করার পর তিন-শ্রেণির নির্ভুলতা প্রকাশিত ৯৫% থেকে নেমে প্রায় ৮০% হয়েছে। কম সংখ্যাটিই আসলে টেকসই।",
+      "দ্রুত যাচাই: সবার আগে রোগী অনুযায়ী ডেটা ভাগ করুন, সব রিস্যাম্পলিং ও টিউনিং শুধু ট্রেনিং ফোল্ডের ভেতরে করুন, আর দেখুন কোনো ফিচার লেবেল থেকে হিসাব করা যায় কিনা।"
+    ]
+  }
+},
+{
+  "date": "2026-12-29",
+  "tag": "About",
+  "en": {
+    "title": "Welcome to my tech notes",
+    "body": [
+      "Here I'll post short notes on new tools, algorithms and inventions in machine learning, AI and biomedical engineering, in both English and Bengali.",
+      "Each note says what the thing is, why it matters, and what to check before trusting the claims around it."
+    ]
+  },
+  "bn": {
+    "title": "আমার টেক নোটে স্বাগতম",
+    "body": [
+      "এখানে আমি মেশিন লার্নিং, কৃত্রিম বুদ্ধিমত্তা এবং বায়োমেডিকেল ইঞ্জিনিয়ারিংয়ের নতুন টুল, অ্যালগরিদম ও উদ্ভাবন নিয়ে ছোট ছোট লেখা দেব, ইংরেজি ও বাংলা দুই ভাষাতেই।",
+      "প্রতিটি লেখায় থাকবে জিনিসটা কী, কেন গুরুত্বপূর্ণ, আর এর দাবিগুলো বিশ্বাস করার আগে কী যাচাই করা দরকার।"
+    ]
+  }
+}
+]
