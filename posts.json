@@ -1,42 +1,123 @@
 [
-{
-  "date": "2026-12-30",
-  "tag": "ML & AI",
-  "en": {
-    "title": "Data leakage: why some 99% accuracies aren't real",
-    "body": [
-      "Data leakage happens when information about the test set sneaks into training. The model then looks excellent on paper and fails on new patients.",
-      "Three common forms: oversampling (such as SMOTE) before the data is split, so synthetic copies of test samples end up in training; recordings from the same patient on both sides of the split; and features that define the label, such as predicting a questionnaire's depression score from the questionnaire's own items.",
-      "In my EMG work, fixing the first two moved 3-class accuracy from a published 95% to about 80%. The lower number is the one that holds up.",
-      "Quick checks: split by patient first, do every resampling and tuning step inside the training fold, and ask whether any feature could be computed from the label."
+  {
+    "date": "2026-12-30",
+    "tag": "News",
+    "ai": true,
+    "en": {
+      "title": "Reevaluating Noise Removal in ECG and EEG Signals",
+      "body": [
+        "A recent critical review assesses common denoising methods used for electrocardiogram (ECG) and electroencephalogram (EEG) signals. The study highlights that higher signal-to-noise ratio does not necessarily ensure clinical utility, as aggressive filtering can unintentionally distort critical diagnostic waveforms such as QRS complexes, ST segments, and epileptiform spikes.",
+        "The researchers analyzed classical filters, wavelet transforms, source separation, and deep learning techniques across four clinical environments: ambulatory ECG, intensive care EEG monitoring, sleep tracking, and offline diagnostic analysis. They structured these findings around eight key performance trade-offs.",
+        "Why it matters: For biomedical engineers and healthcare researchers, this work emphasizes that signal processing pipelines must prioritize clinical fidelity over raw noise suppression, ensuring automated AI diagnostic tools receive uncorrupted medical features."
+      ]
+    },
+    "bn": {
+      "title": "ইসিজি ও ইইজি সিগন্যাল ডিনয়েজিংয়ে ক্লিনিক্যাল তথ্যের সুরক্ষা",
+      "body": [
+        "সাম্প্রতিক এক পর্যালোচনায় ইলেক্ট্রোকার্ডিওগ্রাম (ECG) ও ইলেক্ট্রোএনসেফালোগ্রাম (EEG) সিগন্যাল প্রক্রিয়াকরণের প্রচলিত নয়েজ দূরীকরণ (denoising) পদ্ধতিগুলো বিশ্লেষণ করা হয়েছে। এতে দেখা যায়, উচ্চ সিগন্যাল-টু-নয়েজ রেশিও (SNR) পেলেই সিগন্যালের ক্লিনিক্যাল উপযোগিতা নিশ্চিত হয় না, কারণ ভুল প্রক্রিয়াকরণে কিউআরএস (QRS) বা এপিলেপসি নির্দেশক জরুরি প্যাটার্ন নষ্ট হতে পারে।",
+        "গবেষকেরা অ্যাম্বুলেটরি ইসিজি, আইসিইউ মনিটরিং এবং ঘুমের পরীক্ষার মতো চারটি ক্ষেত্রে ক্লাসিক্যাল ফিল্টারিং, ওয়েভলেট ও ডিপ লার্নিং (deep learning) পদ্ধতির কার্যকারিতা এবং আটটি কাঠামোগত সীমাবদ্ধতা পর্যালোচনা করেছেন।",
+        "কেন গুরুত্বপূর্ণ: বায়োমেডিকেল ইঞ্জিনিয়ার ও স্বাস্থ্য গবেষকদের জন্য এটি স্মরণ করিয়ে দেয় যে, কেবল নয়েজ কমানোই যথেষ্ট নয়; বরং রোগ শনাক্তকারী সূক্ষ্ম ক্লিনিক্যাল উপাদানগুলো অবিকৃত রাখা জরুরি, যাতে পরবর্তী এআই বিশ্লেষণ নির্ভুল হয়।"
+      ]
+    },
+    "links": [
+      {
+        "label": "arXiv (Signal Processing)",
+        "url": "https://arxiv.org/abs/2612.46200"
+      }
     ]
   },
-  "bn": {
-    "title": "ডেটা লিকেজ: কেন কিছু ৯৯% নির্ভুলতা আসল নয়",
-    "body": [
-      "ডেটা লিকেজ ঘটে যখন টেস্ট সেটের তথ্য কোনোভাবে ট্রেনিংয়ে ঢুকে পড়ে। তখন কাগজে-কলমে মডেলটিকে দারুণ দেখায়, কিন্তু নতুন রোগীর ক্ষেত্রে তা ব্যর্থ হয়।",
-      "তিনটি সাধারণ রূপ: ডেটা ভাগ করার আগেই ওভারস্যাম্পলিং (যেমন SMOTE) করা, ফলে টেস্ট নমুনার কৃত্রিম কপি ট্রেনিংয়ে চলে যায়; একই রোগীর রেকর্ডিং ট্রেন ও টেস্ট দুই ভাগেই রাখা; আর এমন ফিচার ব্যবহার করা যা দিয়েই লেবেল তৈরি, যেমন প্রশ্নপত্রের নিজের প্রশ্নগুলো দিয়েই সেই প্রশ্নপত্রের বিষণ্নতা স্কোর অনুমান করা।",
-      "আমার ইএমজি গবেষণায় প্রথম দুটি ভুল ঠিক করার পর তিন-শ্রেণির নির্ভুলতা প্রকাশিত ৯৫% থেকে নেমে প্রায় ৮০% হয়েছে। কম সংখ্যাটিই আসলে টেকসই।",
-      "দ্রুত যাচাই: সবার আগে রোগী অনুযায়ী ডেটা ভাগ করুন, সব রিস্যাম্পলিং ও টিউনিং শুধু ট্রেনিং ফোল্ডের ভেতরে করুন, আর দেখুন কোনো ফিচার লেবেল থেকে হিসাব করা যায় কিনা।"
-    ]
-  }
-},
-{
-  "date": "2026-12-29",
-  "tag": "About",
-  "en": {
-    "title": "Welcome to my tech notes",
-    "body": [
-      "Here I'll post short notes on new tools, algorithms and inventions in machine learning, AI and biomedical engineering, in both English and Bengali.",
-      "Each note says what the thing is, why it matters, and what to check before trusting the claims around it."
+  {
+    "date": "2026-12-30",
+    "tag": "News",
+    "ai": true,
+    "en": {
+      "title": "Successful Transcontinental Robotic Surgery Trial",
+      "body": [
+        "Surgeons in the United States successfully performed ten robotic prostate surgeries on patients in Angola under a prospective clinical trial overseen by the US Food and Drug Administration. The procedures were executed remotely without any reported complications during or following the operations.",
+        "The milestone demonstrates the practical feasibility of transcontinental telesurgery over long-distance network connections, confirming that precision medical operations can be controlled reliably halfway across the world.",
+        "Why it matters: This progress shows how remote robotic systems can bridge global healthcare gaps, enabling patients in regions with surgical shortages to receive specialized treatments from expert surgeons located worldwide."
+      ]
+    },
+    "bn": {
+      "title": "আন্তঃমহাদেশীয় রোবোটিক টেলিসার্জারির সফল পরীক্ষা",
+      "body": [
+        "যুক্তরাষ্ট্রের ফুড অ্যান্ড ড্রাগ অ্যাডমিনিস্ট্রেশনের তত্ত্বাবধানে পরিচালিত এক ক্লিনিক্যাল ট্রায়ালে মার্কিন সার্জনরা রোবট নিয়ন্ত্রণের মাধ্যমে অ্যাঙ্গোলার দশজন রোগীর প্রোস্টেট অপারেশন সফলভাবে সম্পন্ন করেছেন। পুরো প্রক্রিয়াটি দূরবর্তী অবস্থান থেকে পরিচালিত হয় এবং অস্ত্রোপচার চলাকালীন বা পরবর্তীতে কোনো ধরনের জটিলতা দেখা যায়নি।",
+        "এই সাফল্য দূরপাল্লার নেটওয়ার্ক সংযোগের মাধ্যমে আন্তঃমহাদেশীয় টেলিসার্জারির (telesurgery) বাস্তব প্রয়োগযোগ্যতা প্রমাণ করেছে। এটি নিশ্চিত করে যে হাজার হাজার কিলোমিটার দূর থেকেও সূক্ষ্ম অস্ত্রোপচার নির্ভরযোগ্যভাবে নিয়ন্ত্রণ করা সম্ভব।",
+        "কেন গুরুত্বপূর্ণ: বায়োমেডিকেল প্রযুক্তি ও দূরচিকিৎসার এই অগ্রগতি ভৌগোলিক দূরত্ব কমিয়ে আনতে পারে। এর ফলে বিশেষজ্ঞ চিকিৎসকের সংকট থাকা অঞ্চলেও আধুনিক ও জটিল অস্ত্রোপচার সেবা পৌঁছে দেওয়া সহজ হবে।"
+      ]
+    },
+    "links": [
+      {
+        "label": "Nature",
+        "url": "https://www.nature.com/articles/d41586-026-03946-8"
+      }
     ]
   },
-  "bn": {
-    "title": "আমার টেক নোটে স্বাগতম",
-    "body": [
-      "এখানে আমি মেশিন লার্নিং, কৃত্রিম বুদ্ধিমত্তা এবং বায়োমেডিকেল ইঞ্জিনিয়ারিংয়ের নতুন টুল, অ্যালগরিদম ও উদ্ভাবন নিয়ে ছোট ছোট লেখা দেব, ইংরেজি ও বাংলা দুই ভাষাতেই।",
-      "প্রতিটি লেখায় থাকবে জিনিসটা কী, কেন গুরুত্বপূর্ণ, আর এর দাবিগুলো বিশ্বাস করার আগে কী যাচাই করা দরকার।"
+  {
+    "date": "2026-12-30",
+    "tag": "News",
+    "ai": true,
+    "en": {
+      "title": "Analog Chips Enter Data Centers to Accelerate AI",
+      "body": [
+        "Hardware developers are preparing to introduce analog computing devices to data centers to handle the intense workloads of large language models. The upcoming Vanguard processor from Mythic AI performs calculations directly within memory, bypassing the standard digital transfers between separate processor and memory chips.",
+        "In-memory analog computing significantly cuts data movement latency and energy use. Although accuracy challenges previously confined analog chips to smaller edge devices such as wearables, updated hardware designs now aim to support heavier AI computation.",
+        "Why it matters: With data centers facing severe power and cooling constraints from generative AI, analog computing hardware offers an alternative architecture for electrical engineers seeking substantial energy efficiency gains during model inference."
+      ]
+    },
+    "bn": {
+      "title": "এআই ডেটা সেন্টারের জন্য প্রস্তুত হচ্ছে অ্যানালগ চিপ",
+      "body": [
+        "লার্জ ল্যাঙ্গুয়েজ মডেলের (LLM) বিপুল কাজের চাপ সামলাতে ডেটা সেন্টারে অ্যানালগ কম্পিউটিং চিপ ব্যবহারের উদ্যোগ নেওয়া হচ্ছে। মিথিক এআই নির্মিত 'ভ্যানগার্ড' নামের একটি প্রসেসর সরাসরি মেমরির ভেতরে গণনা সম্পন্ন করে, যা প্রসেসর ও মেমরির মধ্যে প্রচলিত ডেটা স্থানান্তরের সময় ও শক্তির অপচয় দূর করে।",
+        "ইন-মেমরি অ্যানালগ কম্পিউটিং বিদ্যুৎ খরচ কমাতে অত্যন্ত কার্যকর। এর আগে যথার্থতার (accuracy) সীমাবদ্ধতার কারণে এ ধরনের চিপ কেবল ওয়্যারেবল বা প্রান্তিক ডিভাইসেই সীমাবদ্ধ ছিল, তবে নতুন নকশা এটিকে ভারী এআই কাজের উপযোগী করছে।",
+        "কেন গুরুত্বপূর্ণ: কৃত্রিম বুদ্ধিমত্তা মডেলগুলোর জন্য ডেটা সেন্টারে বিদ্যুতের চাহিদা দ্রুত বাড়ছে। এই বাস্তবতায় অ্যানালগ প্রসেসিং ইলেকট্রিক্যাল ইঞ্জিনিয়ারদের জন্য একটি শক্তি-সাশ্রয়ী বিকল্প আর্কিটেকচার তৈরি করছে, যা উচ্চক্ষমতার এআই ইনফারেন্সকে আরও টেকসই করতে পারে।"
+      ]
+    },
+    "links": [
+      {
+        "label": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/analog-ai-chips"
+      }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "tag": "ML & AI",
+    "en": {
+      "title": "Data leakage: why some 99% accuracies aren't real",
+      "body": [
+        "Data leakage happens when information about the test set sneaks into training. The model then looks excellent on paper and fails on new patients.",
+        "Three common forms: oversampling (such as SMOTE) before the data is split, so synthetic copies of test samples end up in training; recordings from the same patient on both sides of the split; and features that define the label, such as predicting a questionnaire's depression score from the questionnaire's own items.",
+        "In my EMG work, fixing the first two moved 3-class accuracy from a published 95% to about 80%. The lower number is the one that holds up.",
+        "Quick checks: split by patient first, do every resampling and tuning step inside the training fold, and ask whether any feature could be computed from the label."
+      ]
+    },
+    "bn": {
+      "title": "ডেটা লিকেজ: কেন কিছু ৯৯% নির্ভুলতা আসল নয়",
+      "body": [
+        "ডেটা লিকেজ ঘটে যখন টেস্ট সেটের তথ্য কোনোভাবে ট্রেনিংয়ে ঢুকে পড়ে। তখন কাগজে-কলমে মডেলটিকে দারুণ দেখায়, কিন্তু নতুন রোগীর ক্ষেত্রে তা ব্যর্থ হয়।",
+        "তিনটি সাধারণ রূপ: ডেটা ভাগ করার আগেই ওভারস্যাম্পলিং (যেমন SMOTE) করা, ফলে টেস্ট নমুনার কৃত্রিম কপি ট্রেনিংয়ে চলে যায়; একই রোগীর রেকর্ডিং ট্রেন ও টেস্ট দুই ভাগেই রাখা; আর এমন ফিচার ব্যবহার করা যা দিয়েই লেবেল তৈরি, যেমন প্রশ্নপত্রের নিজের প্রশ্নগুলো দিয়েই সেই প্রশ্নপত্রের বিষণ্নতা স্কোর অনুমান করা।",
+        "আমার ইএমজি গবেষণায় প্রথম দুটি ভুল ঠিক করার পর তিন-শ্রেণির নির্ভুলতা প্রকাশিত ৯৫% থেকে নেমে প্রায় ৮০% হয়েছে। কম সংখ্যাটিই আসলে টেকসই।",
+        "দ্রুত যাচাই: সবার আগে রোগী অনুযায়ী ডেটা ভাগ করুন, সব রিস্যাম্পলিং ও টিউনিং শুধু ট্রেনিং ফোল্ডের ভেতরে করুন, আর দেখুন কোনো ফিচার লেবেল থেকে হিসাব করা যায় কিনা।"
+      ]
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "tag": "About",
+    "en": {
+      "title": "Welcome to my tech notes",
+      "body": [
+        "Here I'll post short notes on new tools, algorithms and inventions in machine learning, AI and biomedical engineering, in both English and Bengali.",
+        "Each note says what the thing is, why it matters, and what to check before trusting the claims around it."
+      ]
+    },
+    "bn": {
+      "title": "আমার টেক নোটে স্বাগতম",
+      "body": [
+        "এখানে আমি মেশিন লার্নিং, কৃত্রিম বুদ্ধিমত্তা এবং বায়োমেডিকেল ইঞ্জিনিয়ারিংয়ের নতুন টুল, অ্যালগরিদম ও উদ্ভাবন নিয়ে ছোট ছোট লেখা দেব, ইংরেজি ও বাংলা দুই ভাষাতেই।",
+        "প্রতিটি লেখায় থাকবে জিনিসটা কী, কেন গুরুত্বপূর্ণ, আর এর দাবিগুলো বিশ্বাস করার আগে কী যাচাই করা দরকার।"
+      ]
+    }
   }
-}
 ]
