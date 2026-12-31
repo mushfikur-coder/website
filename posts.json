@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-31",
+    "tag": "News",
+    "ai": true,
+    "en": {
+      "title": "Voice-Analyzing AI Screens for Alzheimer's in Under a Minute",
+      "body": [
+        "Researchers are developing an artificial intelligence screening tool designed to identify hidden markers of Alzheimer’s disease and dementia from brief speech samples. By evaluating subtle patterns in how a person speaks, the system can spot minute cognitive shifts in less than sixty seconds.",
+        "Why it matters: Conventional clinical methods often diagnose dementia only after noticeable symptoms appear. Fast, non-invasive voice analysis could enable scalable screening years before standard examinations, helping clinicians detect neurodegenerative risks early without uncomfortable or lengthy hospital procedures."
+      ]
+    },
+    "bn": {
+      "title": "কথোপকথন বিশ্লেষণ করে এক মিনিটেই আলঝেইমার শনাক্ত করবে এআই",
+      "body": [
+        "গবেষকরা কৃত্রিম বুদ্ধিমত্তা বা এআই-ভিত্তিক (AI) এমন একটি স্ক্রিনিং পদ্ধতি তৈরি করছেন, যা মানুষের কথা বলার ধরন বিশ্লেষণ করে ডিমেনশিয়া এবং আলঝেইমার রোগের প্রাথমিক লক্ষণ শনাক্ত করতে পারে। মাত্র এক মিনিটেরও কম সময়ে কণ্ঠস্বরের সূক্ষ্ম পরিবর্তন বিশ্লেষণ করে এটি মানসিক দক্ষতার অবনতি চিহ্নিত করতে সক্ষম।",
+        "কেন গুরুত্বপূর্ণ: প্রচলিত ক্লিনিক্যাল পদ্ধতিতে রোগটি ধরা পড়ার বহু বছর আগেই এআই-ভিত্তিক এই কণ্ঠস্বর বিশ্লেষণের মাধ্যমে প্রাথমিক ঝুঁকি শনাক্ত করা সম্ভব হতে পারে। এতে কোনো কষ্টদায়ক শারীরিক পরীক্ষা ছাড়াই খুব দ্রুত ও সহজে বড় জনগোষ্ঠীর মাঝে স্মৃতিভ্রংশ বা আলঝেইমারের প্রাথমিক পরীক্ষা চালানো সহজ হবে।"
+      ]
+    },
+    "links": [
+      {
+        "label": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "tag": "News",
+    "ai": true,
+    "en": {
+      "title": "Muscle-Implanted Magnets Could Enable More Natural Prosthetics",
+      "body": [
+        "Scientists studying motor control have found that the brain processes physical movement by interpreting muscle sensations as coordinated patterns rather than individual, isolated signals.",
+        "Building on this insight, researchers suggest that miniature magnets implanted directly into muscle tissue could precisely track contractions. This approach could allow artificial hands and bionic limbs to move and feel far more naturally to the user.",
+        "Why it matters: Current prosthetic limbs often lack intuitive control and realistic feedback. Understanding coordinated muscle signals and tracking them with muscle-embedded magnets could significantly improve prosthetics, helping amputees regain fluid, natural motor capabilities."
+      ]
+    },
+    "bn": {
+      "title": "পেশিতে ক্ষুদ্র চুম্বক বসিয়ে কৃত্রিম হাতে মিলবে স্বাভাবিক অনুভূতি",
+      "body": [
+        "বিজ্ঞানীরা মস্তিষ্কের নড়াচড়া নিয়ন্ত্রণের প্রক্রিয়া নিয়ে গবেষণায় দেখতে পেয়েছেন যে মস্তিষ্ক পেশির সংকেতগুলোকে আলাদা আলাদাভাবে না দেখে একটি সমন্বিত প্যাটার্ন হিসেবে গ্রহণ ও বিশ্লেষণ করে।",
+        "এই ধারণার ওপর ভিত্তি করে গবেষকরা জানিয়েছেন, পেশির ভেতর ক্ষুদ্র চুম্বক প্রতিস্থাপন করে অঙ্গের নড়াচড়া নিখুঁতভাবে ট্র্যাক করা সম্ভব। এর ফলে কৃত্রিম হাত বা প্রস্থেটিক অঙ্গগুলো আরও স্বাভাবিকভাবে নাড়ানো এবং তার বাস্তব অনুভূতি পাওয়া যেতে পারে।",
+        "কেন গুরুত্বপূর্ণ: প্রচলিত কৃত্রিম হাত বা অঙ্গে বাস্তবসম্মত সংবেদন ও স্বাভাবিক নড়াচড়ার অভাব থাকে। পেশির সমন্বিত সিগন্যাল ট্র্যাক করতে সক্ষম এই প্রযুক্তি বায়োমেডিকেল ডিভাইস ও প্রস্থেটিক্স তৈরিতে নতুন সম্ভাবনার দ্বার উন্মোচন করতে পারে, যা ব্যবহারকারীদের স্বাভাবিক চলাফেরায় বড় ভূমিকা রাখবে।"
+      ]
+    },
+    "links": [
+      {
+        "label": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005152.htm"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "tag": "News",
+    "ai": true,
+    "en": {
+      "title": "Brain-Inspired Neuromorphic Chips Move Toward Consumer Devices",
+      "body": [
+        "Neuromorphic computing, which mimics the neural architecture of the human brain to achieve high efficiency with minimal power, is transitioning from research laboratories into consumer electronics.",
+        "Rather than competing directly with large data centers, these brain-inspired chips target small, always-on devices. This allows hardware to process sensor data and run artificial intelligence locally without transmitting information to the cloud or rapidly depleting batteries.",
+        "Why it matters: Edge applications require devices to run machine learning models under severe energy limits. Neuromorphic processors offer a viable solution for intelligent wearables, sensors, and personal electronics, enabling local decision-making without constant network connectivity."
+      ]
+    },
+    "bn": {
+      "title": "ভোক্তা পর্যায়ে আসছে মস্তিষ্ক-অনুকরণকারী নিউরোমরফিক চিপ",
+      "body": [
+        "মানুষের মস্তিষ্কের গঠন ও কার্যপদ্ধতি অনুসরণ করে তৈরি নিউরোমরফিক কম্পিউটিং (neuromorphic computing) প্রযুক্তি খুব অল্প শক্তি খরচ করে জটিল হিসাব সম্পাদন করতে পারে। দীর্ঘ গবেষণার পর এই ব্রেন-লাইক চিপগুলো এবার বাণিজ্যিক গ্রাহক পণ্যে যুক্ত হতে শুরু করেছে।",
+        "বৃহৎ ক্লাউডভিত্তিক কাঠামোর বিকল্প হিসেবে নয়, বরং এগুলো ছোট আকারের সবসময় সচল (always-on) ডিভাইসের জন্য তৈরি হচ্ছে। ফলে ইন্টারনেট বা ক্লাউডে ডেটা না পাঠিয়েই সরাসরি ডিভাইসে এআই (AI) মডেল চালানো সম্ভব হবে।",
+        "কেন গুরুত্বপূর্ণ: স্বাস্থ্য পর্যবেক্ষণকারী ওয়্যারেবল সেন্সর এবং ব্যাটারি-চালিত ডিভাইসে মেশিন লার্নিং (machine learning) চালানোর জন্য স্বল্প শক্তির হার্ডওয়্যার অপরিহার্য। নিউরোমরফিক চিপ ক্লাউডের ওপর নির্ভরতা কমিয়ে স্থানীয়ভাবে দ্রুত সিগন্যাল প্রসেসিং এবং কৃত্রিম বুদ্ধিমত্তা ব্যবহারের সুযোগ তৈরি করবে।"
+      ]
+    },
+    "links": [
+      {
+        "label": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "tag": "News",
     "ai": true,
