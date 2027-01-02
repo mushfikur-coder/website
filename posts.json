@@ -1,5 +1,80 @@
 [
   {
+    "date": "2027-01-02",
+    "tag": "News",
+    "ai": true,
+    "en": {
+      "title": "Reliable Neuro-Fuzzy Learning for Wearable Sensors Under Failure",
+      "body": [
+        "Researchers developed a reliability-aware neuro-fuzzy framework to process multimodal physiological signals—including ECG, EMG, respiration, and electrodermal activity—when wearable sensors experience faults or noise. The system combines adaptive Gaussian fuzzy memberships with convolutional features extracted from wavelet scalograms using a conditional gating mechanism.",
+        "Why it matters: Wearable health monitors frequently suffer from motion artifacts, loose contacts, or sensor dropouts. Building robust machine learning models that maintain diagnostic accuracy despite missing or corrupted signals is crucial for continuous, real-world patient monitoring."
+      ]
+    },
+    "bn": {
+      "title": "সেন্সর বিকল হলেও শারীরবৃত্তীয় সংকেত বিশ্লেষণে সক্ষম নিউরো-ফাজি মডেল",
+      "body": [
+        "পরিধেয় সেন্সর বিকল বা ত্রুটিযুক্ত হলেও যাতে নির্ভুলভাবে শারীরিক অবস্থা নির্ণয় করা যায়, সেজন্য গবেষকরা একটি নিউরো-ফাজি (neuro-fuzzy) মডেল তৈরি করেছেন। এই পদ্ধতিতে ইসিজি (ECG), ইএমজি (EMG), শ্বাস-প্রশ্বাস ও ত্বকের সংকেত বিশ্লেষণ করতে অ্যাডাপ্টিভ ফাজি মেম্বারশিপ এবং ওয়েভলেট স্ক্যালোগ্রাম (wavelet scalograms) থেকে প্রাপ্ত কনভোলিউশনাল ফিচার যুক্ত করা হয়েছে।",
+        "কেন গুরুত্বপূর্ণ: দৈনন্দিন জীবনে পরিধেয় স্বাস্থ্য মনিটরে প্রায়ই সংকেত বিঘ্নিত হয় বা সেন্সর সংযোগ বিচ্ছিন্ন হয়ে পড়ে। এ ধরনের পরিস্থিতিতেও কৃত্রিম বুদ্ধিমত্তা যাতে নির্ভরযোগ্য ফলাফল দিতে পারে, তা বাস্তবমুখী বায়োমেডিকেল ডিভাইস তৈরিতে অত্যন্ত সহায়ক হবে।"
+      ]
+    },
+    "links": [
+      {
+        "label": "arXiv (Machine Learning)",
+        "url": "https://arxiv.org/abs/2612.49263"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "tag": "News",
+    "ai": true,
+    "en": {
+      "title": "Explainable Machine Learning Detects Power Grid Non-Technical Losses",
+      "body": [
+        "Researchers evaluated explainable machine learning approaches, including transformer-based architectures, to detect non-technical losses such as electricity theft and meter irregularities in power distribution grids. Analyzing real-world electricity consumption data from utility meters, the study focuses on making model predictions transparent alongside improving classification performance.",
+        "Why it matters: Power theft and metering anomalies cause major economic and operational challenges for electric utilities worldwide. Providing interpretable AI models allows utility engineers to trust automated detections and pinpoint grid irregularities without relying on opaque black-box systems."
+      ]
+    },
+    "bn": {
+      "title": "বিদ্যুৎ চুরি ও অপচয় রোধে ব্যাখ্যাযোগ্য মেশিন লার্নিং",
+      "body": [
+        "বিদ্যুৎ বিতরণ ব্যবস্থায় বিদ্যুৎ চুরি ও মিটারিংয়ের অনিয়মজনিত ক্ষতি (non-technical losses) শনাক্ত করতে গবেষকরা ব্যাখ্যাযোগ্য মেশিন লার্নিং (explainable ML) পদ্ধতি প্রয়োগ করেছেন। গ্রিসের বিদ্যুৎ বিতরণ নেটওয়ার্কের বাস্তব তথ্য বিশ্লেষণ করে তারা প্রচলিত মডেলের পাশাপাশি আধুনিক ট্রান্সফরমার-ভিত্তিক আর্কিটেকচারের কার্যকারিতা যাচাই করেন।",
+        "কেন গুরুত্বপূর্ণ: বিদ্যুৎ চুরি ও কারিগরি বহির্ভূত অপচয় বিদ্যুৎ খাতের একটি বড় সমস্যা। কৃত্রিম বুদ্ধিমত্তার সিদ্ধান্ত গ্রহণের প্রক্রিয়াটি বোধগম্য হলে বিদ্যুৎ প্রকৌশলীদের পক্ষে স্বয়ংক্রিয় ফলাফল যাচাই করা এবং গ্রিডের অনিয়ম দূর করা অনেক সহজ হয়।"
+      ]
+    },
+    "links": [
+      {
+        "label": "arXiv (Machine Learning)",
+        "url": "https://arxiv.org/abs/2612.49254"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "tag": "News",
+    "ai": true,
+    "en": {
+      "title": "Niobium Phosphide Nanowires Outperform Copper at Small Scales",
+      "body": [
+        "Researchers at Stanford discovered that nanoscale wires made of niobium phosphide conduct electricity more efficiently as their size decreases. This behavior contrasts sharply with conventional copper interconnects, whose electrical resistance escalates dramatically when miniaturized below nanoscale limits due to electron scattering.",
+        "Why it matters: As microchips become denser, traditional copper wiring generates excessive heat and slows data transmission between transistors. Materials that conduct better at sub-microscopic scales could pave the way for faster, highly energy-efficient next-generation integrated circuits."
+      ]
+    },
+    "bn": {
+      "title": "ক্ষুদ্রাতিক্ষুদ্র চিপের জন্য তামার চেয়েও কার্যকর নাইওবিয়াম ফসফাইড তার",
+      "body": [
+        "স্ট্যানফোর্ড বিশ্ববিদ্যালয়ের গবেষকরা আবিষ্কার করেছেন যে নাইওবিয়াম ফসফাইড (niobium phosphide) দিয়ে তৈরি অতি-ক্ষুদ্র তারের আকার যত ছোট হয়, তার বিদ্যুৎ পরিবাহিতা তত বৃদ্ধি পায়। প্রচলিত তামার তারের ক্ষেত্রে ক্ষুদ্রাতিক্ষুদ্র পরিসরে বৈদ্যুতিক রোধ (resistance) অতিরিক্ত বেড়ে গেলেও নতুন এই উপাদানটি সেই সীমাবদ্ধতা অতিক্রম করে।",
+        "কেন গুরুত্বপূর্ণ: কম্পিউটার চিপের আকার ক্রমশ সংকুচিত হওয়ায় তামার সংযোগকারী তার অতিরিক্ত তাপ সৃষ্টি করে এবং গতি কমিয়ে দেয়। ক্ষুদ্র পরিসরে উত্তম পরিবাহী এমন উপাদান সেমিকন্ডাক্টর শিল্পে আরও দ্রুতগতির ও বিদ্যুৎ-সাশ্রয়ী ইন্টিগ্রেটেড সার্কিট (IC) তৈরিতে কার্যকর ভূমিকা রাখবে।"
+      ]
+    },
+    "links": [
+      {
+        "label": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "tag": "News",
     "ai": true,
